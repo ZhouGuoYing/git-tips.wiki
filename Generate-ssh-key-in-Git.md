@@ -3,7 +3,7 @@
 cd %userprofile%/.ssh
 
 --To generate the ssh key
-ssh-keygen -t rsa -C "joye_g_zhou@manulife.com"
+ssh-keygen -t rsa -C "email address"
 
 --List out all of the files
 ls -la
