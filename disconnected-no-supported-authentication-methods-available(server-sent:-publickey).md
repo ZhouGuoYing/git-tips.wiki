@@ -1,0 +1,1 @@
+Right click and then choose 'TortoriseGit-->setting-->network',then update the SSH client to the path where ssh.exe in Git located. For example 'C:\Program Files\Git\usr\bin\ssh.exe'.
